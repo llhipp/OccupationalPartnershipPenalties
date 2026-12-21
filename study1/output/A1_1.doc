@@ -1,0 +1,264 @@
+{\rtf1\ansi\deff0 {\fonttbl{\f0\fnil Garamond;}}
+{\info {\author .}{\company .}{\title .}}
+\deflang1033\plain\fs20
+{\footer\pard\qc\plain\f0\fs20\chpgn\par}
+{
+{\b\qc\line Study 1 }{\par}
+{\trowd\trgaph108\trleft-108
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx850
+\fs20 \pard\intbl \qr {\b Gender-atypical occupation}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx1700
+\fs20 \pard\intbl \qr {\b Gender-typical Occupation}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx3020
+\fs20 \pard\intbl \qr {\b Gender}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx5020
+\fs20 \pard\intbl \qr {\b Birth cohort}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx6340
+\fs20 \pard\intbl \qr {\b Age}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx7780
+\fs20 \pard\intbl \qr {\b Education}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx8780
+\fs20 \pard\intbl \qr {\b N}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx9780
+\fs20 \pard\intbl \qr {\b p-value (one-sided test)}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 78.4}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {83.7}\cell
+\cellx3020
+\fs20 \pard\intbl \ql {Full Sample}\cell
+\cellx5020
+\fs20 \pard\intbl \ql {}\cell
+\cellx6340
+\fs20 \pard\intbl \ql {}\cell
+\cellx7780
+\fs20 \pard\intbl \ql {}\cell
+\cellx8780
+\fs20 \pard\intbl \qr {657231}\cell
+\cellx9780
+\fs20 \pard\intbl \qr {    0.000}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 74.9}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {80.1}\cell
+\cellx3020
+\fs20 \pard\intbl \ql {Men}\cell
+\cellx5020
+\fs20 \pard\intbl \ql {}\cell
+\cellx6340
+\fs20 \pard\intbl \ql {}\cell
+\cellx7780
+\fs20 \pard\intbl \ql {}\cell
+\cellx8780
+\fs20 \pard\intbl \qr {339691}\cell
+\cellx9780
+\fs20 \pard\intbl \qr {0}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 82.2}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {87.7}\cell
+\cellx3020
+\fs20 \pard\intbl \ql {Women}\cell
+\cellx5020
+\fs20 \pard\intbl \ql {}\cell
+\cellx6340
+\fs20 \pard\intbl \ql {}\cell
+\cellx7780
+\fs20 \pard\intbl \ql {}\cell
+\cellx8780
+\fs20 \pard\intbl \qr {317540}\cell
+\cellx9780
+\fs20 \pard\intbl \qr {0}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 82.5}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {87.6}\cell
+\cellx3020
+\fs20 \pard\intbl \ql {}\cell
+\cellx5020
+\fs20 \pard\intbl \ql {Born 1975 or earlier}\cell
+\cellx6340
+\fs20 \pard\intbl \ql {}\cell
+\cellx7780
+\fs20 \pard\intbl \ql {}\cell
+\cellx8780
+\fs20 \pard\intbl \qr {388342}\cell
+\cellx9780
+\fs20 \pard\intbl \qr {0}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 74.0}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {79.6}\cell
+\cellx3020
+\fs20 \pard\intbl \ql {}\cell
+\cellx5020
+\fs20 \pard\intbl \ql {Born after 1975}\cell
+\cellx6340
+\fs20 \pard\intbl \ql {}\cell
+\cellx7780
+\fs20 \pard\intbl \ql {}\cell
+\cellx8780
+\fs20 \pard\intbl \qr {268889}\cell
+\cellx9780
+\fs20 \pard\intbl \qr {0}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 73.3}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {77.7}\cell
+\cellx3020
+\fs20 \pard\intbl \ql {Men}\cell
+\cellx5020
+\fs20 \pard\intbl \ql {}\cell
+\cellx6340
+\fs20 \pard\intbl \ql {28-46 Years}\cell
+\cellx7780
+\fs20 \pard\intbl \ql {}\cell
+\cellx8780
+\fs20 \pard\intbl \qr {149638}\cell
+\cellx9780
+\fs20 \pard\intbl \qr {    0.000}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 77.2}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {83.3}\cell
+\cellx3020
+\fs20 \pard\intbl \ql {Men}\cell
+\cellx5020
+\fs20 \pard\intbl \ql {}\cell
+\cellx6340
+\fs20 \pard\intbl \ql {47-65 Years}\cell
+\cellx7780
+\fs20 \pard\intbl \ql {}\cell
+\cellx8780
+\fs20 \pard\intbl \qr {190053}\cell
+\cellx9780
+\fs20 \pard\intbl \qr {    0.000}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 81.6}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {87.1}\cell
+\cellx3020
+\fs20 \pard\intbl \ql {Women}\cell
+\cellx5020
+\fs20 \pard\intbl \ql {}\cell
+\cellx6340
+\fs20 \pard\intbl \ql {28-46 Years}\cell
+\cellx7780
+\fs20 \pard\intbl \ql {}\cell
+\cellx8780
+\fs20 \pard\intbl \qr {142702}\cell
+\cellx9780
+\fs20 \pard\intbl \qr {    0.000}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 83.2}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {87.9}\cell
+\cellx3020
+\fs20 \pard\intbl \ql {Women}\cell
+\cellx5020
+\fs20 \pard\intbl \ql {}\cell
+\cellx6340
+\fs20 \pard\intbl \ql {47-65 Years}\cell
+\cellx7780
+\fs20 \pard\intbl \ql {}\cell
+\cellx8780
+\fs20 \pard\intbl \qr {174838}\cell
+\cellx9780
+\fs20 \pard\intbl \qr {    0.000}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 73.9}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {78.7}\cell
+\cellx3020
+\fs20 \pard\intbl \ql {Men}\cell
+\cellx5020
+\fs20 \pard\intbl \ql {}\cell
+\cellx6340
+\fs20 \pard\intbl \ql {}\cell
+\cellx7780
+\fs20 \pard\intbl \ql {Non-tertiary}\cell
+\cellx8780
+\fs20 \pard\intbl \qr {215673}\cell
+\cellx9780
+\fs20 \pard\intbl \qr {    0.000}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 76.7}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {83.0}\cell
+\cellx3020
+\fs20 \pard\intbl \ql {Men}\cell
+\cellx5020
+\fs20 \pard\intbl \ql {}\cell
+\cellx6340
+\fs20 \pard\intbl \ql {}\cell
+\cellx7780
+\fs20 \pard\intbl \ql {Tertiary}\cell
+\cellx8780
+\fs20 \pard\intbl \qr {124018}\cell
+\cellx9780
+\fs20 \pard\intbl \qr {    0.000}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 81.1}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {87.9}\cell
+\cellx3020
+\fs20 \pard\intbl \ql {Women}\cell
+\cellx5020
+\fs20 \pard\intbl \ql {}\cell
+\cellx6340
+\fs20 \pard\intbl \ql {}\cell
+\cellx7780
+\fs20 \pard\intbl \ql {Non-tertiary}\cell
+\cellx8780
+\fs20 \pard\intbl \qr {220002}\cell
+\cellx9780
+\fs20 \pard\intbl \qr {    0.000}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 84.0}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {86.0}\cell
+\cellx3020
+\fs20 \pard\intbl \ql {Women}\cell
+\cellx5020
+\fs20 \pard\intbl \ql {}\cell
+\cellx6340
+\fs20 \pard\intbl \ql {}\cell
+\cellx7780
+\fs20 \pard\intbl \ql {Tertiary}\cell
+\cellx8780
+\fs20 \pard\intbl \qr {97538}\cell
+\cellx9780
+\fs20 \pard\intbl \qr {    0.000}\cell
+\row}
+
+
+\writepositionforappend
+{\trowd\trgaph108\trleft-108
+\clbrdrt\brdrw15\brdrs\cellx9780 \cell
+\row}}}

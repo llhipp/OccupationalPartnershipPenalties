@@ -1,0 +1,152 @@
+{\rtf1\ansi\deff0 {\fonttbl{\f0\fnil Garamond;}}
+{\info {\author .}{\company .}{\title .}}
+\deflang1033\plain\fs20
+{\footer\pard\qc\plain\f0\fs20\chpgn\par}
+{
+{\b\qc\line Study 3 }{\par}
+{\trowd\trgaph108\trleft-108
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx850
+\fs20 \pard\intbl \qr {\b 2nd order preference for date in gender-atypical occupation}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx1700
+\fs20 \pard\intbl \qr {\b Gender}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx3260
+\fs20 \pard\intbl \qr {\b Age}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx4580
+\fs20 \pard\intbl \qr {\b Education}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx5680
+\fs20 \pard\intbl \qr {\b N}\cell
+\clbrdrt\brdrw10\brdrs \clbrdrb\brdrw25\brdrs \cellx6780
+\fs20 \pard\intbl \qr {\b p-value (one-sided test)}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 47.8}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {}\cell
+\cellx3260
+\fs20 \pard\intbl \ql {Pooled sample}\cell
+\cellx4580
+\fs20 \pard\intbl \ql {}\cell
+\cellx5680
+\fs20 \pard\intbl \qr {1255}\cell
+\cellx6780
+\fs20 \pard\intbl \qr {    0.060}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 59.2}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {Men}\cell
+\cellx3260
+\fs20 \pard\intbl \ql {28-46 yrs}\cell
+\cellx4580
+\fs20 \pard\intbl \ql {}\cell
+\cellx5680
+\fs20 \pard\intbl \qr {142}\cell
+\cellx6780
+\fs20 \pard\intbl \qr {    0.011}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 48.1}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {Men}\cell
+\cellx3260
+\fs20 \pard\intbl \ql {47-65 yrs}\cell
+\cellx4580
+\fs20 \pard\intbl \ql {}\cell
+\cellx5680
+\fs20 \pard\intbl \qr {372}\cell
+\cellx6780
+\fs20 \pard\intbl \qr {    0.233}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 42.1}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {Women}\cell
+\cellx3260
+\fs20 \pard\intbl \ql {28-46 yrs}\cell
+\cellx4580
+\fs20 \pard\intbl \ql {}\cell
+\cellx5680
+\fs20 \pard\intbl \qr {261}\cell
+\cellx6780
+\fs20 \pard\intbl \qr {    0.005}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 47.5}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {Women}\cell
+\cellx3260
+\fs20 \pard\intbl \ql {47-65 yrs}\cell
+\cellx4580
+\fs20 \pard\intbl \ql {}\cell
+\cellx5680
+\fs20 \pard\intbl \qr {478}\cell
+\cellx6780
+\fs20 \pard\intbl \qr {    0.135}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 47.4}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {Men}\cell
+\cellx3260
+\fs20 \pard\intbl \ql {Pooled sample}\cell
+\cellx4580
+\fs20 \pard\intbl \ql {w/o college}\cell
+\cellx5680
+\fs20 \pard\intbl \qr {196}\cell
+\cellx6780
+\fs20 \pard\intbl \qr {    0.237}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 53.5}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {Men}\cell
+\cellx3260
+\fs20 \pard\intbl \ql {Pooled sample}\cell
+\cellx4580
+\fs20 \pard\intbl \ql {w/ college}\cell
+\cellx5680
+\fs20 \pard\intbl \qr {318}\cell
+\cellx6780
+\fs20 \pard\intbl \qr {    0.107}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 48.8}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {Women}\cell
+\cellx3260
+\fs20 \pard\intbl \ql {Pooled sample}\cell
+\cellx4580
+\fs20 \pard\intbl \ql {w/o college}\cell
+\cellx5680
+\fs20 \pard\intbl \qr {336}\cell
+\cellx6780
+\fs20 \pard\intbl \qr {    0.330}\cell
+\row}
+{\trowd\trgaph108\trleft-108
+\cellx850
+\fs20 \pard\intbl \ql { 42.9}\cell
+\cellx1700
+\fs20 \pard\intbl \ql {Women}\cell
+\cellx3260
+\fs20 \pard\intbl \ql {Pooled sample}\cell
+\cellx4580
+\fs20 \pard\intbl \ql {w/ college}\cell
+\cellx5680
+\fs20 \pard\intbl \qr {403}\cell
+\cellx6780
+\fs20 \pard\intbl \qr {    0.002}\cell
+\row}
+
+
+\writepositionforappend
+{\trowd\trgaph108\trleft-108
+\clbrdrt\brdrw15\brdrs\cellx6780 \cell
+\row}}}
